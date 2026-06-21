@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulator CC Motor Indonesia — Hitung Kapasitas Mesin Motor</title>
+  <meta name="description" content="Hitung kapasitas mesin motor (CC) secara cepat, akurat, dan profesional. Kalkulator CC Motor dengan simulasi Bore Up, analisis performa, dan riwayat perhitungan.">
+  <meta name="keywords" content="kalkulator cc motor, hitung cc motor, bore up, diameter piston, langkah piston, kapasitas mesin, simulasi bore up">
+  <meta name="author" content="Kalkulator CC Motor Indonesia">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Kalkulator CC Motor Indonesia">
+  <meta property="og:description" content="Hitung kapasitas mesin motor secara cepat, akurat, dan profesional.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kalkulatorccmotor.my.id">
+  <meta name="theme-color" content="#0B0F19">
+  <link rel="canonical" href="https://kalkulatorccmotor.my.id">
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-[#0B0F19] text-white font-['Inter',sans-serif] overflow-x-hidden bg-grid">
+
+  <!-- Glow Orbs -->
+  <div class="glow-orb glow-orb-1 fixed"></div>
+  <div class="glow-orb glow-orb-2 fixed"></div>
+  <div class="glow-orb glow-orb-3 fixed"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar-blur fixed top-0 left-0 right-0 z-50 border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-400 flex items-center justify-center font-bold text-sm group-hover:scale-110 transition-transform duration-300 shadow-lg shadow-blue-500/20">CC</div>
+          <div class="hidden sm:block">
+            <span class="font-semibold text-sm">Kalkulator CC Motor</span>
+            <span class="block text-[10px] text-gray-500 -mt-0.5">Indonesia</span>
+          </div>
+        </a>
+        <div class="flex items-center gap-4 sm:gap-6 lg:gap-8 nav-links">
+          <a href="#kalkulator" class="text-xs sm:text-sm text-gray-400 hover:text-white transition-colors duration-300 relative after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-0.5 after:bg-blue-400 after:transition-all after:duration-300 hover:after:w-full">Kalkulator</a>
+          <a href="#boreup" class="text-xs sm:text-sm text-gray-400 hover:text-white transition-colors duration-300 relative after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-0.5 after:bg-blue-400 after:transition-all after:duration-300 hover:after:w-full">Bore Up</a>
+          <a href="#edukasi" class="text-xs sm:text-sm text-gray-400 hover:text-white transition-colors duration-300 relative after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-0.5 after:bg-blue-400 after:transition-all after:duration-300 hover:after:w-full">Edukasi</a>
+          <a href="#riwayat" class="text-xs sm:text-sm text-gray-400 hover:text-white transition-colors duration-300 relative after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-0.5 after:bg-blue-400 after:transition-all after:duration-300 hover:after:w-full">Riwayat</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative min-h-screen flex items-center pt-16 sm:pt-20 overflow-hidden hero-mesh">
+    <div class="absolute inset-0 bg-grid-light opacity-50"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+      <div class="grid lg:grid-cols-2 gap-8 sm:gap-16 items-center hero-gap">
+        <div class="space-y-6 sm:space-y-10 fade-in pt-8 sm:pt-12 lg:pt-0">
+          <div class="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full bg-blue-500/8 border border-blue-500/15 text-blue-400 text-xs sm:text-sm animate-border-glow">
+            <span class="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse"></span>
+            Kalkulator Mesin Motor #1 Indonesia
+          </div>
+          <div>
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-bold leading-[1.1] tracking-tight hero-heading">
+              Kalkulator
+              <br>
+              <span class="bg-gradient-to-r from-blue-400 via-cyan-400 to-blue-500 bg-clip-text text-transparent">CC Motor</span>
+            </h1>
+            <p class="text-base sm:text-lg lg:text-xl text-gray-400 leading-relaxed max-w-xl mt-4 sm:mt-6">
+              Hitung kapasitas mesin motor secara cepat, akurat, dan profesional.
+              Dilengkapi simulasi Bore Up, analisis performa &ndash; langsung dari browser.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3 sm:gap-4">
+            <a href="#kalkulator" class="btn-premium group relative inline-flex items-center gap-2 sm:gap-2.5 px-5 sm:px-8 py-3 sm:py-4 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-xl font-semibold text-xs sm:text-sm shadow-lg shadow-blue-500/20 hover:shadow-xl hover:shadow-blue-500/30 transition-all duration-300 hover:-translate-y-0.5">
+              Mulai Menghitung
+              <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="#rumus" class="inline-flex items-center gap-2 sm:gap-2.5 px-5 sm:px-8 py-3 sm:py-4 rounded-xl border border-white/10 text-xs sm:text-sm font-semibold hover:bg-white/[0.04] transition-all duration-300 hover:border-white/20">
+              <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+              Pelajari Rumus
+            </a>
+          </div>
+
+          <!-- Stats Cards -->
+          <div class="grid grid-cols-3 gap-2 sm:gap-4 pt-4 stats-card-grid">
+            <div class="p-3 sm:p-4 rounded-2xl bg-white/[0.03] border border-white/5 stat-card">
+              <div class="text-lg sm:text-2xl font-bold bg-gradient-to-r from-green-400 to-emerald-400 bg-clip-text text-transparent stat-value">99.9%</div>
+              <div class="text-[10px] sm:text-xs text-gray-500 mt-0.5 sm:mt-1 leading-tight">Akurasi Perhitungan</div>
+            </div>
+            <div class="p-3 sm:p-4 rounded-2xl bg-white/[0.03] border border-white/5 stat-card">
+              <div class="text-lg sm:text-2xl font-bold bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent stat-value">Bore Up</div>
+              <div class="text-[10px] sm:text-xs text-gray-500 mt-0.5 sm:mt-1 leading-tight">Simulasi Lengkap</div>
+            </div>
+            <div class="p-3 sm:p-4 rounded-2xl bg-white/[0.03] border border-white/5 stat-card">
+              <div class="text-lg sm:text-2xl font-bold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent stat-value">1-16</div>
+              <div class="text-[10px] sm:text-xs text-gray-500 mt-0.5 sm:mt-1 leading-tight">Support Multi Silinder</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Piston SVG Illustration -->
+        <div class="hidden lg:flex justify-center fade-in" style="animation-delay: 0.15s">
+          <div class="relative piston-container">
+            <div class="absolute inset-0 bg-gradient-to-br from-blue-500/10 to-cyan-500/5 rounded-full blur-3xl -z-10"></div>
+            <svg width="380" height="380" viewBox="0 0 380 380" fill="none" xmlns="http://www.w3.org/2000/svg" class="animate-float-slow">
+              <!-- Outer Ring -->
+              <circle cx="190" cy="190" r="160" stroke="url(#pistonGrad1)" stroke-width="1" opacity="0.3"/>
+              <circle cx="190" cy="190" r="140" stroke="url(#pistonGrad1)" stroke-width="0.5" opacity="0.15"/>
+
+              <!-- Piston Body -->
+              <rect x="155" y="100" width="70" height="120" rx="6" fill="url(#pistonGrad2)" stroke="url(#pistonGrad1)" stroke-width="1.5" class="animate-piston"/>
+              <!-- Piston Rings -->
+              <rect x="157" y="108" width="66" height="6" rx="2" fill="rgba(59,130,246,0.3)"/>
+              <rect x="157" y="120" width="66" height="6" rx="2" fill="rgba(59,130,246,0.2)"/>
+              <rect x="157" y="132" width="66" height="6" rx="2" fill="rgba(59,130,246,0.15)"/>
+
+              <!-- Connecting Rod -->
+              <rect x="185" y="220" width="10" height="60" rx="3" fill="url(#pistonGrad3)"/>
+              <circle cx="190" cy="228" r="8" stroke="rgba(96,165,250,0.4)" stroke-width="1.5" fill="rgba(59,130,246,0.1)"/>
+              <circle cx="190" cy="272" r="6" stroke="rgba(96,165,250,0.4)" stroke-width="1" fill="rgba(59,130,246,0.1)"/>
+
+              <!-- Crankshaft -->
+              <circle cx="190" cy="290" r="20" stroke="url(#pistonGrad1)" stroke-width="1.5" fill="rgba(59,130,246,0.05)"/>
+              <circle cx="190" cy="290" r="6" fill="rgba(96,165,250,0.4)"/>
+
+              <!-- Cylinder Wall -->
+              <rect x="140" y="95" width="6" height="120" rx="2" fill="url(#pistonGrad3)" opacity="0.4"/>
+              <rect x="234" y="95" width="6" height="120" rx="2" fill="url(#pistonGrad3)" opacity="0.4"/>
+
+              <!-- Spark lines -->
+              <g opacity="0.4" class="animate-spin-slow" transform-origin="190 150">
+                <line x1="190" y1="80" x2="190" y2="92" stroke="rgba(96,165,250,0.3)" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="240" y1="130" x2="228" y2="130" stroke="rgba(96,165,250,0.3)" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="190" y1="180" x2="190" y2="168" stroke="rgba(96,165,250,0.3)" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="140" y1="130" x2="152" y2="130" stroke="rgba(96,165,250,0.3)" stroke-width="1.5" stroke-linecap="round"/>
+              </g>
+
+              <!-- CC Badge -->
+              <g transform="translate(265, 100)">
+                <rect x="0" y="0" width="52" height="28" rx="8" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.3)"/>
+                <text x="26" y="19" text-anchor="middle" fill="rgba(96,165,250,0.9)" font-size="12" font-weight="700" font-family="'JetBrains Mono',monospace">CC</text>
+              </g>
+
+              <!-- Glow dots -->
+              <circle cx="190" cy="60" r="3" fill="rgba(59,130,246,0.4)" class="animate-pulse"/>
+              <circle cx="310" cy="190" r="2" fill="rgba(6,182,212,0.4)" class="animate-pulse" style="animation-delay: 1s"/>
+              <circle cx="70" cy="190" r="2" fill="rgba(59,130,246,0.3)" class="animate-pulse" style="animation-delay: 2s"/>
+              <circle cx="190" cy="320" r="2.5" fill="rgba(6,182,212,0.3)" class="animate-pulse" style="animation-delay: 0.5s"/>
+
+              <!-- Measurement arrows -->
+              <g opacity="0.3">
+                <line x1="254" y1="108" x2="254" y2="212" stroke="rgba(96,165,250,0.4)" stroke-width="1" stroke-dasharray="3 3"/>
+                <polygon points="254,106 250,114 258,114" fill="rgba(96,165,250,0.4)"/>
+                <polygon points="254,214 250,206 258,206" fill="rgba(96,165,250,0.4)"/>
+                <text x="258" y="166" fill="rgba(96,165,250,0.4)" font-size="8" font-family="'JetBrains Mono',monospace">STROKE</text>
+              </g>
+
+              <defs>
+                <linearGradient id="pistonGrad1" x1="0" y1="0" x2="380" y2="380">
+                  <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.6"/>
+                  <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.4"/>
+                  <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.6"/>
+                </linearGradient>
+                <linearGradient id="pistonGrad2" x1="155" y1="100" x2="225" y2="220">
+                  <stop offset="0%" stop-color="rgba(59,130,246,0.15)"/>
+                  <stop offset="100%" stop-color="rgba(6,182,212,0.08)"/>
+                </linearGradient>
+                <linearGradient id="pistonGrad3" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="rgba(59,130,246,0.3)"/>
+                  <stop offset="100%" stop-color="rgba(6,182,212,0.15)"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-[#0B0F19] to-transparent z-10"></div>
+  </section>
+
+  <!-- Kalkulator Section -->
+  <section id="kalkulator" class="py-16 sm:py-24 lg:py-32 relative section-py">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10 sm:mb-16 fade-in">
+        <span class="text-blue-400 text-xs sm:text-sm font-semibold tracking-widest uppercase">Kalkulator</span>
+        <h2 class="text-2xl sm:text-4xl lg:text-5xl font-bold mt-3 sm:mt-4 tracking-tight section-title">Hitung CC Motor</h2>
+        <p class="text-gray-400 mt-3 sm:mt-4 max-w-lg mx-auto text-sm sm:text-base">Masukkan spesifikasi mesin motor Anda. Pilih satuan mm atau cm, lalu hitung.</p>
+      </div>
+      <div class="grid lg:grid-cols-5 gap-8 items-start">
+        <div class="lg:col-span-3 fade-in">
+          <div class="glass-premium rounded-3xl p-5 sm:p-8">
+            <div class="grid sm:grid-cols-2 gap-4 sm:gap-6">
+              <div class="space-y-2.5">
+                <label class="text-sm font-medium text-gray-300 flex items-center gap-2">
+                  <svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
+                  Diameter Piston (Bore)
+                </label>
+                <input type="number" id="bore" step="0.01" min="0" placeholder="0" class="input-premium w-full px-4 sm:px-5 py-3.5 sm:py-4 bg-white/[0.04] border border-white/10 rounded-xl text-white placeholder-gray-600 focus:border-blue-500/40 focus:ring-0 text-base sm:text-lg font-medium">
+              </div>
+              <div class="space-y-2.5">
+                <label class="text-sm font-medium text-gray-300 flex items-center gap-2">
+                  <svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l4-4m0 0l4 4m-4-4v12"/></svg>
+                  Langkah Piston (Stroke)
+                </label>
+                <input type="number" id="stroke" step="0.01" min="0" placeholder="0" class="input-premium w-full px-4 sm:px-5 py-3.5 sm:py-4 bg-white/[0.04] border border-white/10 rounded-xl text-white placeholder-gray-600 focus:border-blue-500/40 focus:ring-0 text-base sm:text-lg font-medium">
+              </div>
+              <div class="space-y-2.5">
+                <label class="text-sm font-medium text-gray-300 flex items-center gap-2">
+                  <svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+                  Jumlah Silinder
+                </label>
+                <input type="number" id="silinder" min="1" max="16" placeholder="1" class="input-premium w-full px-4 sm:px-5 py-3.5 sm:py-4 bg-white/[0.04] border border-white/10 rounded-xl text-white placeholder-gray-600 focus:border-blue-500/40 focus:ring-0 text-base sm:text-lg font-medium">
+              </div>
+              <div class="space-y-2.5">
+                <label class="text-sm font-medium text-gray-300">Satuan</label>
+                <div class="grid grid-cols-2 gap-2">
+                  <button id="satuan-mm" class="px-3 sm:px-4 py-3 sm:py-3.5 rounded-xl border text-xs sm:text-sm font-semibold transition-all duration-300 bg-blue-500/20 border-blue-500/50 text-blue-400">mm</button>
+                  <button id="satuan-cm" class="px-3 sm:px-4 py-3 sm:py-3.5 rounded-xl border text-xs sm:text-sm font-semibold transition-all duration-300 bg-white/[0.04] border-white/10 text-gray-400 hover:bg-white/[0.08]">cm</button>
+                </div>
+              </div>
+            </div>
+            <button id="btn-hitung" class="btn-premium w-full mt-6 sm:mt-8 px-5 sm:px-8 py-3.5 sm:py-4 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-xl font-semibold text-xs sm:text-sm shadow-lg shadow-blue-500/20 hover:shadow-xl hover:shadow-blue-500/30 transition-all duration-300 hover:-translate-y-0.5 flex items-center justify-center gap-2.5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+              Hitung CC Motor
+            </button>
+          </div>
+        </div>
+
+        <!-- Hasil Premium -->
+        <div id="hasil-container" class="lg:col-span-2 fade-in" style="animation-delay: 0.1s">
+          <div class="glass-premium rounded-3xl p-5 sm:p-8 h-full flex flex-col">
+
+            <!-- Placeholder -->
+            <div id="hasil-placeholder" class="flex-1 flex flex-col items-center justify-center text-center py-8">
+              <div class="w-20 h-20 rounded-3xl bg-gradient-to-br from-blue-500/10 to-cyan-500/10 border border-blue-500/10 flex items-center justify-center mb-5">
+                <svg class="w-10 h-10 text-blue-400/50" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+              </div>
+              <p class="text-gray-500 text-sm">Masukkan data mesin,</p>
+              <p class="text-gray-500 text-sm">lalu tekan <span class="text-blue-400">Hitung CC Motor</span></p>
+            </div>
+
+            <!-- Hasil Content -->
+            <div id="hasil-content" class="hidden flex-1 flex flex-col animate-scale-in">
+              <div class="text-center mb-8">
+                <p class="text-xs text-gray-500 tracking-widest uppercase mb-2">Hasil Perhitungan</p>
+                <div class="flex items-baseline justify-center gap-2">
+                  <span id="hasil-cc" class="text-5xl sm:text-7xl font-black bg-gradient-to-r from-blue-400 via-cyan-400 to-blue-500 bg-clip-text text-transparent cc-glow cc-result">0</span>
+                  <span class="text-2xl text-gray-500 font-semibold">CC</span>
+                </div>
+              </div>
+              <div class="space-y-3 flex-1">
+                <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/5">
+                  <div class="flex items-center gap-4">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-yellow-500/15 to-orange-500/15 flex items-center justify-center">
+                      <svg class="w-5 h-5 text-yellow-400/80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <div>
+                      <p class="text-xs text-gray-500 mb-0.5">Kategori Motor</p>
+                      <p id="hasil-kategori" class="text-sm font-semibold text-white"></p>
+                    </div>
+                  </div>
+                </div>
+                <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/5">
+                  <div class="flex items-center gap-4">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-blue-500/15 to-cyan-500/15 flex items-center justify-center">
+                      <svg class="w-5 h-5 text-blue-400/80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                    </div>
+                    <div>
+                      <p class="text-xs text-gray-500 mb-0.5">Karakter Mesin</p>
+                      <p id="hasil-karakter" class="text-sm text-gray-300 leading-relaxed"></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Loading -->
+            <div id="loading" class="hidden flex-1 flex items-center justify-center">
+              <div class="text-center">
+                <div class="relative w-20 h-20 mx-auto mb-5">
+                  <div class="absolute inset-0 rounded-full border-2 border-white/5"></div>
+                  <div class="absolute inset-0 rounded-full border-2 border-transparent border-t-blue-400 animate-spin"></div>
+                  <div class="absolute inset-0 rounded-full border-2 border-transparent border-b-cyan-400 animate-spin" style="animation-duration: 0.8s; animation-direction: reverse;"></div>
+                  <div class="absolute inset-3 rounded-full bg-gradient-to-br from-blue-500/10 to-cyan-500/10 flex items-center justify-center">
+                    <svg class="w-6 h-6 text-blue-400/70 animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                  </div>
+                </div>
+                <p class="text-sm text-gray-500">Menghitung kapasitas mesin...</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detail Perhitungan -->
+  <section id="detail-perhitungan" class="py-16 relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div id="detail-content" class="hidden fade-in">
+        <div class="text-center mb-8 sm:mb-12">
+          <span class="text-blue-400 text-xs sm:text-sm font-semibold tracking-widest uppercase">Detail Perhitungan</span>
+          <h2 class="text-2xl sm:text-4xl font-bold mt-3 tracking-tight section-title">Langkah Perhitungan</h2>
+          <p class="text-gray-400 mt-3 sm:mt-4 text-sm sm:text-base">Berikut adalah langkah-langkah detail perhitungan CC motor Anda.</p>
+        </div>
+        <div class="divider-premium mb-8"></div>
+        <div id="detail-langkah" class="space-y-4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rumus Section -->
+  <section id="rumus" class="py-16 sm:py-24 lg:py-32 relative section-py">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10 sm:mb-16 fade-in">
+        <span class="text-blue-400 text-xs sm:text-sm font-semibold tracking-widest uppercase">Rumus</span>
+        <h2 class="text-2xl sm:text-4xl lg:text-5xl font-bold mt-4 tracking-tight section-title">Rumus Perhitungan CC</h2>
+        <p class="text-gray-400 mt-3 sm:mt-4 max-w-lg mx-auto text-sm sm:text-base">Rumus standar yang digunakan untuk menghitung kapasitas mesin motor.</p>
+      </div>
+      <div class="glass-premium rounded-3xl p-5 sm:p-12 fade-in text-center" style="animation-delay: 0.1s">
+        <div class="space-y-8">
+          <div class="inline-block px-8 py-6 rounded-2xl bg-gradient-to-r from-blue-500/5 to-cyan-500/5 border border-blue-500/10">
+            <code class="text-base sm:text-2xl lg:text-3xl font-['JetBrains_Mono',monospace] text-blue-300 tracking-tight break-all">
+              CC = <span class="text-cyan-300">π</span> × (<span class="text-blue-300">D</span> ÷ 2)² × <span class="text-cyan-300">S</span> × <span class="text-blue-300">C</span>
+            </code>
+          </div>
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 text-left">
+            <div class="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-white/5 hover:bg-white/[0.05] transition-colors">
+              <span class="text-base sm:text-lg font-bold font-['JetBrains_Mono',monospace] text-cyan-400">π</span>
+              <p class="text-xs sm:text-sm text-gray-400 mt-1.5">3.14 <span class="text-gray-600">(Pi)</span></p>
+            </div>
+            <div class="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-white/5 hover:bg-white/[0.05] transition-colors">
+              <span class="text-base sm:text-lg font-bold font-['JetBrains_Mono',monospace] text-blue-400">D</span>
+              <p class="text-xs sm:text-sm text-gray-400 mt-1.5">Diameter Piston <span class="text-gray-600">(cm)</span></p>
+            </div>
+            <div class="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-white/5 hover:bg-white/[0.05] transition-colors">
+              <span class="text-base sm:text-lg font-bold font-['JetBrains_Mono',monospace] text-cyan-400">S</span>
+              <p class="text-xs sm:text-sm text-gray-400 mt-1.5">Langkah Piston <span class="text-gray-600">(cm)</span></p>
+            </div>
+            <div class="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-white/5 hover:bg-white/[0.05] transition-colors">
+              <span class="text-base sm:text-lg font-bold font-['JetBrains_Mono',monospace] text-blue-400">C</span>
+              <p class="text-xs sm:text-sm text-gray-400 mt-1.5">Jumlah Silinder</p>
+            </div>
+          </div>
+          <p class="text-gray-600 text-sm">Diameter dan Langkah piston dikonversi ke centimeter (cm) sebelum dihitung.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bore Up Simulation -->
+  <section id="boreup" class="py-16 sm:py-24 lg:py-32 relative section-py">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10 sm:mb-16 fade-in">
+        <span class="text-blue-400 text-xs sm:text-sm font-semibold tracking-widest uppercase">Simulasi</span>
+        <h2 class="text-2xl sm:text-4xl lg:text-5xl font-bold mt-3 sm:mt-4 tracking-tight section-title">Simulasi Bore Up</h2>
+        <p class="text-gray-400 mt-3 sm:mt-4 max-w-lg mx-auto text-sm sm:text-base">Simulasikan perubahan kapasitas mesin setelah Bore Up. Bandingkan CC lama dan baru.</p>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-8">
+        <div class="fade-in">
+          <div class="glass-premium rounded-3xl p-5 sm:p-8">
+            <h3 class="text-lg font-semibold mb-2">Data Awal</h3>
+            <p class="text-xs text-gray-500 mb-6">Masukkan spesifikasi mesin sebelum Bore Up</p>
+            <div class="grid sm:grid-cols-3 gap-4 mb-8">
+              <div class="space-y-2.5">
+                <label class="text-sm font-medium text-gray-300">Bore Awal (mm)</label>
+                <input type="number" id="bore-awal" step="0.01" min="0" placeholder="0" class="input-premium w-full px-3 sm:px-4 py-3 sm:py-3.5 bg-white/[0.04] border border-white/10 rounded-xl text-white placeholder-gray-600 focus:border-blue-500/40">
+              </div>
+              <div class="space-y-2.5">
+                <label class="text-sm font-medium text-gray-300">Stroke Awal (mm)</label>
+                <input type="number" id="stroke-awal" step="0.01" min="0" placeholder="0" class="input-premium w-full px-3 sm:px-4 py-3 sm:py-3.5 bg-white/[0.04] border border-white/10 rounded-xl text-white placeholder-gray-600 focus:border-blue-500/40">
+              </div>
+              <div class="space-y-2.5">
+                <label class="text-sm font-medium text-gray-300">Silinder</label>
+                <input type="number" id="silinder-boreup" min="1" max="16" placeholder="1" class="input-premium w-full px-3 sm:px-4 py-3 sm:py-3.5 bg-white/[0.04] border border-white/10 rounded-xl text-white placeholder-gray-600 focus:border-blue-500/40">
+              </div>
+            </div>
+            <div class="divider-premium mb-8"></div>
+            <h3 class="text-lg font-semibold mb-2">Data Baru</h3>
+            <p class="text-xs text-gray-500 mb-6">Masukkan spesifikasi mesin setelah Bore Up</p>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="space-y-2.5">
+                <label class="text-sm font-medium text-gray-300">Bore Baru (mm)</label>
+                <input type="number" id="bore-baru" step="0.01" min="0" placeholder="0" class="input-premium w-full px-3 sm:px-4 py-3 sm:py-3.5 bg-white/[0.04] border border-white/10 rounded-xl text-white placeholder-gray-600 focus:border-blue-500/40">
+              </div>
+              <div class="space-y-2.5">
+                <label class="text-sm font-medium text-gray-300">Stroke Baru (mm)</label>
+                <input type="number" id="stroke-baru" step="0.01" min="0" placeholder="0" class="input-premium w-full px-3 sm:px-4 py-3 sm:py-3.5 bg-white/[0.04] border border-white/10 rounded-xl text-white placeholder-gray-600 focus:border-blue-500/40">
+              </div>
+            </div>
+            <button id="btn-boreup" class="btn-premium w-full mt-6 sm:mt-8 px-5 sm:px-8 py-3.5 sm:py-4 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-xl font-semibold text-xs sm:text-sm shadow-lg shadow-blue-500/20 hover:shadow-xl hover:shadow-blue-500/30 transition-all duration-300 hover:-translate-y-0.5 flex items-center justify-center gap-2.5">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+              Simulasikan Bore Up
+            </button>
+          </div>
+        </div>
+
+        <!-- Hasil Bore Up Premium -->
+        <div class="fade-in" style="animation-delay: 0.1s">
+          <div id="boreup-placeholder" class="glass-premium rounded-3xl p-5 sm:p-8 h-full flex flex-col items-center justify-center text-center">
+            <div class="w-20 h-20 rounded-3xl bg-gradient-to-br from-blue-500/10 to-cyan-500/10 border border-blue-500/10 flex items-center justify-center mb-5">
+              <svg class="w-10 h-10 text-blue-400/50" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <p class="text-gray-500 text-sm">Masukkan data awal dan baru,</p>
+            <p class="text-gray-500 text-sm">lalu tekan <span class="text-blue-400">Simulasikan</span></p>
+          </div>
+
+          <div id="boreup-content" class="hidden glass-premium rounded-3xl p-5 sm:p-8 animate-scale-in">
+            <div class="flex items-center justify-between mb-7">
+              <h3 class="text-lg font-semibold">Perbandingan CC</h3>
+              <div class="px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-semibold">Bore Up</div>
+            </div>
+
+            <!-- Comparison Bars -->
+            <div class="space-y-6 mb-8">
+              <div>
+                <div class="flex justify-between text-sm mb-2">
+                  <span class="text-gray-400">CC Awal</span>
+                  <span id="boreup-awal-label" class="font-semibold text-white font-['JetBrains_Mono',monospace]">0 CC</span>
+                </div>
+                <div class="progress-bar-container">
+                  <div id="progress-awal" class="progress-bar-fill" style="width: 50%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-sm mb-2">
+                  <span class="text-gray-400">CC Baru</span>
+                  <span id="boreup-baru-label" class="font-semibold text-cyan-400 font-['JetBrains_Mono',monospace]">0 CC</span>
+                </div>
+                <div class="progress-bar-container">
+                  <div id="progress-baru" class="progress-bar-fill" style="width: 50%; background: linear-gradient(90deg, #06B6D4, #3B82F6)"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="divider-premium mb-6"></div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-white/5 text-center">
+                <p class="text-xs text-gray-500 mb-1.5">Selisih CC</p>
+                <p id="boreup-selisih" class="text-xl sm:text-2xl font-bold text-yellow-400 font-['JetBrains_Mono',monospace]">0 <span class="text-sm font-normal text-gray-400">CC</span></p>
+              </div>
+              <div class="p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-white/5 text-center">
+                <p class="text-xs text-gray-500 mb-1.5">Kenaikan</p>
+                <p id="boreup-persen" class="text-xl sm:text-2xl font-bold text-green-400 font-['JetBrains_Mono',monospace]">0 <span class="text-sm font-normal text-gray-400">%</span></p>
+              </div>
+            </div>
+
+            <div id="analisis-boreup" class="mt-5 p-4 rounded-2xl bg-blue-500/5 border border-blue-500/10 text-center">
+              <p class="text-sm text-blue-300/80" id="analisis-boreup-text"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Riwayat -->
+  <section id="riwayat" class="py-16 sm:py-24 lg:py-32 relative section-py">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-10 fade-in">
+        <div>
+          <span class="text-blue-400 text-sm font-semibold tracking-widest uppercase">Riwayat</span>
+          <h2 class="text-2xl sm:text-4xl font-bold mt-3 tracking-tight section-title">Riwayat Perhitungan</h2>
+          <p class="text-gray-400 mt-2 text-sm">Semua perhitungan tersimpan secara lokal di browser Anda.</p>
+        </div>
+        <button id="btn-hapus-riwayat" class="px-5 py-3 rounded-xl border border-red-500/15 text-red-400 text-sm hover:bg-red-500/10 transition-all duration-300 flex items-center gap-2 flex-shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+          Hapus Semua
+        </button>
+      </div>
+
+      <!-- Search -->
+      <div class="relative mb-6 fade-in" style="animation-delay: 0.05s">
+        <svg class="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        <input type="text" id="search-riwayat" placeholder="Cari berdasarkan bore, stroke, atau CC..." class="search-riwayat w-full py-3.5">
+      </div>
+
+      <div id="riwayat-list" class="space-y-3 fade-in"></div>
+      <div id="riwayat-empty" class="text-center py-20">
+        <div class="w-20 h-20 rounded-3xl bg-white/[0.02] border border-white/5 flex items-center justify-center mx-auto mb-5">
+          <svg class="w-10 h-10 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <p class="text-gray-500 text-sm">Belum ada riwayat perhitungan.</p>
+        <p class="text-gray-600 text-xs mt-1">Hasil perhitungan akan muncul di sini.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Edukasi -->
+  <section id="edukasi" class="py-16 sm:py-24 lg:py-32 relative section-py">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10 sm:mb-16 fade-in">
+        <span class="text-blue-400 text-xs sm:text-sm font-semibold tracking-widest uppercase">Edukasi</span>
+        <h2 class="text-2xl sm:text-4xl lg:text-5xl font-bold mt-3 sm:mt-4 tracking-tight section-title">Pahami Mesin Motor Anda</h2>
+        <p class="text-gray-400 mt-3 sm:mt-4 max-w-lg mx-auto text-sm sm:text-base">Pelajari dasar-dasar kapasitas mesin motor dan cara menghitungnya dengan mudah.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+        <div class="glass-card rounded-3xl p-5 sm:p-7 group fade-in">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-blue-500/15 to-cyan-500/15 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-500">
+            <svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="text-base sm:text-lg font-semibold mb-3">Apa itu CC Motor?</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">CC (<span class="text-gray-300 font-mono">Cubic Centimeter</span>) adalah satuan volume untuk mengukur kapasitas mesin. Semakin besar CC, semakin besar pula tenaga yang dihasilkan. CC menentukan kelas dan performa motor.</p>
+        </div>
+        <div class="glass-card rounded-3xl p-7 group fade-in" style="animation-delay: 0.1s">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-purple-500/15 to-pink-500/15 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-500">
+            <svg class="w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
+          </div>
+          <h3 class="text-base sm:text-lg font-semibold mb-3">Apa itu Bore?</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Bore adalah <span class="text-gray-300">diameter piston</span> atau lubang silinder. Ukuran bore sangat mempengaruhi kapasitas mesin. Semakin besar bore, semakin besar volume ruang bakar &ndash; ini yang dimodifikasi saat Bore Up.</p>
+        </div>
+        <div class="glass-card rounded-3xl p-7 group fade-in" style="animation-delay: 0.2s">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-green-500/15 to-emerald-500/15 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-500">
+            <svg class="w-6 h-6 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l4-4m0 0l4 4m-4-4v12"/></svg>
+          </div>
+          <h3 class="text-base sm:text-lg font-semibold mb-3">Apa itu Stroke?</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Stroke adalah <span class="text-gray-300">jarak tempuh piston</span> dari Titik Mati Atas (TMA) ke Titik Mati Bawah (TMB). Stroke juga dikenal sebagai langkah piston. Memperpanjang stroke disebut <span class="text-gray-300">Stroker</span>.</p>
+        </div>
+        <div class="glass-card rounded-3xl p-7 group fade-in" style="animation-delay: 0.3s">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-yellow-500/15 to-orange-500/15 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-500">
+            <svg class="w-6 h-6 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+          </div>
+          <h3 class="text-base sm:text-lg font-semibold mb-3">Cara Menghitung CC Motor</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Gunakan rumus: <code class="text-blue-300 font-mono text-xs">CC = &pi; &times; (Bore &divide; 2)&sup2; &times; Stroke &times; Silinder</code>. Pastikan bore dan stroke dalam satuan cm. Gunakan kalkulator di atas untuk hitung otomatis.</p>
+        </div>
+        <div class="glass-card rounded-3xl p-7 group fade-in" style="animation-delay: 0.4s">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-red-500/15 to-rose-500/15 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-500">
+            <svg class="w-6 h-6 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+          </div>
+          <h3 class="text-base sm:text-lg font-semibold mb-3">Pengaruh Bore Up</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Bore Up <span class="text-green-400">meningkatkan diameter piston</span>, yang signifikan menambah kapasitas mesin dan tenaga. Namun perlu diimbangi dengan <span class="text-gray-300">karburator/injeksi, pengapian, dan pendinginan</span> yang sesuai.</p>
+        </div>
+        <div class="glass-card rounded-3xl p-7 group fade-in" style="animation-delay: 0.5s">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-indigo-500/15 to-blue-500/15 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform duration-500">
+            <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+          </div>
+          <h3 class="text-base sm:text-lg font-semibold mb-3">Tips Modifikasi Mesin</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Sebelum Bore Up, pahami karakter mesin, ketersediaan spare part, dan sesuaikan dengan kebutuhan harian. Konsultasi dengan mekanik berpengalaman sangat disarankan untuk hasil optimal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Premium -->
+  <footer class="border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-10">
+        <div>
+          <div class="flex items-center gap-3 mb-5">
+            <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-400 flex items-center justify-center font-bold text-sm shadow-lg shadow-blue-500/20">CC</div>
+            <div>
+              <span class="font-semibold text-sm">Kalkulator CC Motor</span>
+              <span class="block text-[10px] text-gray-500 -mt-0.5">Indonesia</span>
+            </div>
+          </div>
+          <p class="text-sm text-gray-500 leading-relaxed">Kalkulator kapasitas mesin motor modern dengan simulasi Bore Up dan analisis performa.</p>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold mb-5">Navigasi</h4>
+          <ul class="space-y-3">
+            <li><a href="#kalkulator" class="footer-link text-sm">Kalkulator</a></li>
+            <li><a href="#rumus" class="footer-link text-sm">Rumus</a></li>
+            <li><a href="#boreup" class="footer-link text-sm">Simulasi Bore Up</a></li>
+            <li><a href="#riwayat" class="footer-link text-sm">Riwayat</a></li>
+            <li><a href="#edukasi" class="footer-link text-sm">Edukasi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold mb-5">Edukasi</h4>
+          <ul class="space-y-3">
+            <li><a href="#edukasi" class="footer-link text-sm">Apa itu CC Motor?</a></li>
+            <li><a href="#edukasi" class="footer-link text-sm">Apa itu Bore &amp; Stroke?</a></li>
+            <li><a href="#edukasi" class="footer-link text-sm">Cara Menghitung CC</a></li>
+            <li><a href="#edukasi" class="footer-link text-sm">Pengaruh Bore Up</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold mb-5">Lainnya</h4>
+          <ul class="space-y-3">
+            <li><a href="#" class="footer-link text-sm">Tentang Website</a></li>
+            <li><a href="https://github.com" target="_blank" rel="noopener noreferrer" class="footer-link text-sm inline-flex items-center gap-2">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              GitHub
+            </a></li>
+            <li><a href="#" class="footer-link text-sm">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="divider-premium mt-12 mb-8"></div>
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-sm text-gray-600">&copy; 2024 Kalkulator CC Motor Indonesia. All rights reserved.</p>
+        <p class="text-xs text-gray-700">Dibuat dengan <span class="text-blue-400/60">&hearts;</span> untuk komunitas otomotif Indonesia</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

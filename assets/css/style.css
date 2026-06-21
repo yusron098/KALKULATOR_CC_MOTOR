@@ -1,0 +1,591 @@
+/* ============================================
+   Kalkulator CC Motor Indonesia - Custom CSS
+   Premium Dark Theme | Futuristic Design
+   Inspired by Vercel, Linear, Raycast, Stripe
+   ============================================ */
+
+::selection {
+  background-color: rgba(59, 130, 246, 0.3);
+  color: #fff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0F19;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+input:focus {
+  outline: none;
+}
+
+/* ============================================
+   Futuristic Grid Background
+   ============================================ */
+.bg-grid {
+  background-image:
+    linear-gradient(rgba(59, 130, 246, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(59, 130, 246, 0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+.bg-grid-light {
+  background-image:
+    linear-gradient(rgba(59, 130, 246, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* ============================================
+   Glow Orbs
+   ============================================ */
+.glow-orb {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+  opacity: 0.4;
+}
+
+.glow-orb-1 {
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.15), transparent 70%);
+  top: -10%;
+  left: -10%;
+}
+
+.glow-orb-2 {
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle rgba(6, 182, 212, 0.1), transparent 70%);
+  bottom: -5%;
+  right: -5%;
+}
+
+.glow-orb-3 {
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.08), transparent 70%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* ============================================
+   Animations
+   ============================================ */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(1deg); }
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.92); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes countUp {
+  from { opacity: 0; transform: scale(0.5); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(59, 130, 246, 0.15), 0 0 40px rgba(59, 130, 246, 0.05); }
+  50% { box-shadow: 0 0 30px rgba(59, 130, 246, 0.25), 0 0 60px rgba(59, 130, 246, 0.1); }
+}
+@keyframes pistonUp {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+@keyframes progressPulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+@keyframes borderGlow {
+  0%, 100% { border-color: rgba(59, 130, 246, 0.1); }
+  50% { border-color: rgba(59, 130, 246, 0.3); }
+}
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 0.7s ease-out forwards;
+}
+.fade-in-up {
+  opacity: 0;
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+.slide-up {
+  opacity: 0;
+  animation: slideUp 0.9s ease-out forwards;
+}
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+.animate-scale-in {
+  animation: scaleIn 0.5s ease-out forwards;
+}
+.animate-glow {
+  animation: glow 3s ease-in-out infinite;
+}
+.animate-piston {
+  animation: pistonUp 2s ease-in-out infinite;
+}
+.animate-spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
+.animate-border-glow {
+  animation: borderGlow 3s ease-in-out infinite;
+}
+
+/* ============================================
+   Glassmorphism Premium
+   ============================================ */
+.glass-premium {
+  background: #111827;
+  background: rgba(17, 24, 39, 0.85);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+@supports not (backdrop-filter: blur(24px)) {
+  .glass-premium {
+    background: rgba(17, 24, 39, 0.95);
+  }
+}
+
+.glass-card {
+  background: #111827;
+  background: rgba(17, 24, 39, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@supports not (backdrop-filter: blur(20px)) {
+  .glass-card {
+    background: rgba(17, 24, 39, 0.95);
+  }
+}
+.glass-card:hover {
+  border-color: rgba(59, 130, 246, 0.15);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3), 0 0 20px rgba(59, 130, 246, 0.05);
+}
+
+/* ============================================
+   Premium Button
+   ============================================ */
+.btn-premium {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-premium::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+  transition: left 0.6s;
+}
+.btn-premium:hover::before {
+  left: 100%;
+}
+
+/* ============================================
+   Input Premium
+   ============================================ */
+.input-premium {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.input-premium:focus {
+  border-color: rgba(59, 130, 246, 0.4);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1), 0 0 20px rgba(59, 130, 246, 0.05);
+}
+
+/* ============================================
+   Progress Bar Bore Up
+   ============================================ */
+.progress-bar-container {
+  width: 100%;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+}
+.progress-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #3B82F6, #06B6D4);
+  transition: width 1s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+}
+.progress-bar-fill::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 20px;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3));
+  border-radius: 4px;
+  animation: progressPulse 2s ease-in-out infinite;
+}
+
+/* ============================================
+   Stats Cards
+   ============================================ */
+.stat-card {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.3);
+}
+
+/* ============================================
+   Piston SVG Container
+   ============================================ */
+.piston-container {
+  position: relative;
+}
+.piston-container svg {
+  filter: drop-shadow(0 0 30px rgba(59, 130, 246, 0.15));
+}
+
+/* ============================================
+   Step Cards
+   ============================================ */
+.step-card {
+  opacity: 0;
+  animation: slideUp 0.5s ease-out forwards;
+}
+.step-card:nth-child(1) { animation-delay: 0.1s; }
+.step-card:nth-child(2) { animation-delay: 0.2s; }
+.step-card:nth-child(3) { animation-delay: 0.3s; }
+.step-card:nth-child(4) { animation-delay: 0.4s; }
+.step-card:nth-child(5) { animation-delay: 0.5s; }
+
+/* ============================================
+   History Items
+   ============================================ */
+.history-item {
+  opacity: 0;
+  animation: slideUp 0.4s ease-out forwards;
+}
+
+@media (max-width: 480px) {
+  .history-item .riwayat-cc-value {
+    font-size: 1.1rem;
+  }
+  .history-item .riwayat-recalc-btn {
+    padding: 0.375rem 0.5rem;
+    font-size: 0.7rem;
+  }
+}
+
+/* ============================================
+   Badge Categories
+   ============================================ */
+.badge-category {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+}
+.badge-irit { background: rgba(34, 197, 94, 0.1); color: #22C55E; border: 1px solid rgba(34, 197, 94, 0.2); }
+.badge-sport { background: rgba(59, 130, 246, 0.1); color: #60A5FA; border: 1px solid rgba(59, 130, 246, 0.2); }
+.badge-premium { background: rgba(168, 85, 247, 0.1); color: #C084FC; border: 1px solid rgba(168, 85, 247, 0.2); }
+.badge-moge { background: rgba(239, 68, 68, 0.1); color: #F87171; border: 1px solid rgba(239, 68, 68, 0.2); }
+
+/* ============================================
+   Responsive - Mobile First Fixes
+   ============================================ */
+@media (max-width: 380px) {
+  .hero-stats-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+  }
+  .hero-stats-grid > div {
+    padding: 0.75rem;
+  }
+  .hero-stats-grid .stat-value {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-links {
+    gap: 0.75rem;
+  }
+  .nav-links a {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .text-5xl { font-size: 2.5rem; }
+  .text-6xl { font-size: 2.75rem; }
+  .text-7xl { font-size: 3.25rem; }
+
+  .hero-heading {
+    font-size: 2.5rem;
+  }
+
+  .section-title {
+    font-size: 1.75rem;
+  }
+
+  .card-padding {
+    padding: 1.25rem;
+  }
+
+  .section-py {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  .hero-gap {
+    gap: 2rem;
+  }
+
+  .cc-result {
+    font-size: 3.5rem;
+  }
+
+  .stats-card-grid {
+    gap: 0.5rem;
+  }
+
+  .nav-desktop {
+    display: none;
+  }
+}
+
+@media (min-width: 641px) {
+  .nav-mobile-menu-btn {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .glow-orb-1 {
+    width: 250px;
+    height: 250px;
+    filter: blur(50px);
+    top: -5%;
+    left: -20%;
+  }
+  .glow-orb-2 {
+    width: 200px;
+    height: 200px;
+    filter: blur(50px);
+    bottom: 0;
+    right: -20%;
+  }
+  .glow-orb-3 {
+    display: none;
+  }
+
+  .history-item-data {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+  .history-item-data .separator {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .boreup-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================
+   Skeleton
+   ============================================ */
+.skeleton {
+  background: linear-gradient(90deg, rgba(255,255,255,0.03) 25%, rgba(255,255,255,0.06) 50%, rgba(255,255,255,0.03) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 0.75rem;
+}
+
+/* ============================================
+   Comparison Arrows Bore Up
+   ============================================ */
+.comparison-arrow {
+  position: relative;
+}
+.comparison-arrow::after {
+  content: '→';
+  position: absolute;
+  font-size: 1.5rem;
+  color: rgba(59, 130, 246, 0.5);
+  animation: float 2s ease-in-out infinite;
+}
+
+/* ============================================
+   Navbar Blur
+   ============================================ */
+.navbar-blur {
+  background: rgba(11, 15, 25, 0.75);
+  backdrop-filter: blur(24px) saturate(1.5);
+  -webkit-backdrop-filter: blur(24px) saturate(1.5);
+}
+
+/* ============================================
+   Footer Links
+   ============================================ */
+.footer-link {
+  color: #9CA3AF;
+  transition: color 0.3s ease;
+  position: relative;
+}
+.footer-link:hover {
+  color: #60A5FA;
+}
+.footer-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: #60A5FA;
+  transition: width 0.3s ease;
+}
+.footer-link:hover::after {
+  width: 100%;
+}
+
+/* ============================================
+   Word Break Utility
+   ============================================ */
+.break-words {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  -ms-word-break: break-word;
+  word-break: break-word;
+}
+
+/* ============================================
+   Search Input Riwayat
+   ============================================ */
+.search-riwayat {
+  padding-left: 2.5rem;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 12px;
+  color: #fff;
+  font-size: 0.875rem;
+  transition: all 0.3s ease;
+}
+.search-riwayat:focus {
+  border-color: rgba(59, 130, 246, 0.3);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.08);
+  background: rgba(255,255,255,0.06);
+}
+.search-riwayat::placeholder {
+  color: #4B5563;
+}
+
+/* ============================================
+   Print
+   ============================================ */
+@media print {
+  nav, .fixed { display: none !important; }
+  body { background: #fff !important; color: #000 !important; }
+  .glass-premium, .glass-card { backdrop-filter: none !important; background: #f5f5f5 !important; border-color: #e5e5e5 !important; }
+}
+
+/* ============================================
+   Hero Mesh Gradient
+   ============================================ */
+.hero-mesh {
+  background:
+    radial-gradient(ellipse 80% 60% at 50% -20%, rgba(59, 130, 246, 0.08), transparent),
+    radial-gradient(ellipse 60% 50% at 80% 80%, rgba(6, 182, 212, 0.06), transparent),
+    radial-gradient(ellipse 50% 40% at 20% 90%, rgba(59, 130, 246, 0.04), transparent);
+}
+
+/* ============================================
+   CC Result Glow
+   ============================================ */
+.cc-glow {
+  text-shadow: 0 0 40px rgba(59, 130, 246, 0.3), 0 0 80px rgba(6, 182, 212, 0.15);
+}
+
+/* ============================================
+   Divider Premium
+   ============================================ */
+.divider-premium {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.2), transparent);
+}
